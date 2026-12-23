@@ -4,6 +4,7 @@ A premium, modern Android Offline Music Player built with Jetpack Compose, Mater
 
 ---
 
+
 ## Architecture & App Setup
 
 The application is structured around standard Android architectural practices using a **Single Activity** design powered by **Jetpack Compose** and **Media3**.
